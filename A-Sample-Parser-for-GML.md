@@ -1,6 +1,4 @@
-# A Sample Parser for GML
-
-## **Table of Contents**
+# **Table of Contents**
 
 1.  [Introduction](#Introduction)
 2.  [Scanner](#scanner)
@@ -25,7 +23,7 @@
 
 -----
 
-## <span id="Introduction">Introduction</span>
+# <span id="Introduction">Introduction</span>
 
 [GML](http://www.fmi.uni-passau.de/Graphlet/GML), the **G**raph
 **M**odelling **L**anguage, is a portable file format for graphs. GML
@@ -42,7 +40,7 @@ designed to be highly portable and can be used as a library.
 
 -----
 
-## <span id="Scanner">Scanner</span>
+# <span id="Scanner">Scanner</span>
 
 The procedure `GML_scanner` implements the scanner for GML files:
 
@@ -133,7 +131,7 @@ defined as follows:
 
 -----
 
-## Parser
+# Parser
 
 The procedure `GML_parser` implements the parser for GML files:
 
@@ -257,7 +255,7 @@ debugging only.
 
 -----
 
-## <span id="Error">Error Handling</span>
+# <span id="Error">Error Handling</span>
 
 The currently read line and column are stored in the global variables
 `GML_line` and `GML_column`. If you are interested in *where* an error
@@ -326,7 +324,7 @@ type `GT_error_value`, which is listed in Table 3.
 
 -----
 
-## <span id="Examples">Examples</span>
+# <span id="Examples">Examples</span>
 
 The following example reads a GML file (filename is specified in the
 command line) and writes the parsed *key-value* pairs and the list of
