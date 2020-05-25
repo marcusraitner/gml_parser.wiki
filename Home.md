@@ -81,55 +81,60 @@ The type `GML_token` is defined as follows:
 Where `kind` determines the type of the token and `value` is its value.
 `kind` is of type `GML_value`, which is listed in Table 1.
 
-`GML_KEY`  
+<table border="1" width="100%" bgcolor="#FAEBD7">
 
-token is the name of a key  
+<tr>
+<td><code>GML_KEY</code><br></td>
+<td>token is the name of a key<br></td>
+<td>data in <code>value.string</code></td>
+</tr>
 
-data in `value.string`
+<tr>
+<td><code>GML_INT</code><br></td>
+<td>token is integer number<br></td>
+<td>data in <code>value.integer</code></td>
+</tr>
 
-`GML_INT`  
+<tr>
+<td><code>GML_DOUBLE</code><br></td>
+<td>token is floating point number<br></td>
+<td>data in <code>value.floating</code></td>
+</tr>
 
-token is integer number  
+<tr>
+<td><code>GML_STRING</code><br></td>
+<td>token is a string<br></td>
+<td>data in <code>value.string</code></td>
+</tr>
 
-data in `value.integer`
+<tr>
+<td><code>GML_L_BRACKET</code><br></td>
+<td>token is left bracket<br></td>
+<td>no data in <code>value</code></td>
+</tr>
 
-`GML_DOUBLE`  
+<tr>
+<td><code>GML_R_BARCKET</code><br></td>
+<td>token is right bracket<br></td>
+<td>no data in <code>value</code></td>
+</tr>
 
-token is floating point number  
+<tr>
+<td><code>GML_END</code><br></td>
+<td><code>EOF</code> was reached (<code>value</code> undefined)<br></td>
+<td>no data in <code>value</code></td>
+</tr>
 
-data in `value.floating`
+<tr>
+<td><code>GML_ERROR</code><br></td>
+<td>error occured while parsing<br></td>
+<td>additional information in <code>value.error</code></td>
+</tr>
 
-`GML_STRING`  
+<caption align="bottom"><em>Table 1.</em> Enumeration 
+<code>GML_value</code>, scanner related entries </caption>
 
-token is a string  
-
-data in `value.string`
-
-`GML_L_BRACKET`  
-
-token is left bracket  
-
-no data in `value`
-
-`GML_R_BARCKET`  
-
-token is right bracket  
-
-no data in `value`
-
-`GML_END`  
-
-`EOF` was reached (`value` undefined)  
-
-no data in `value`
-
-`GML_ERROR`  
-
-error occured while parsing  
-
-additional information in `value.error`
-
-*Table 1.* Enumeration `GML_value`, scanner related entries
+</table>
 
 The `value` field in `GML_token` is of type `GML_tok_val`, which is
 defined as follows:
