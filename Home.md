@@ -213,31 +213,36 @@ there are no more elements in the list.
 The field `kind` determines which of the fields in `value` is used.
 `kind` is of type `GML_value`, which is listed in Table 2.
 
-`GML_INT`  
+<table border="1" width="100%" bgcolor="#FAEBD7">
 
-`value` is a integer number  
+<tr>
+<td><code>GML_INT</code><br></td>
+<td><code>value</code> is a integer number<br></td>
+<td>data in <code>value.integer</code></td>
+</tr>
 
-data in `value.integer`
+<tr>
+<td><code>GML_DOUBLE</code><br></td>
+<td><code>value</code> is a floating point number<br></td>
+<td>data in <code>value.floating</code></td>
+</tr>
 
-`GML_DOUBLE`  
+<tr>
+<td><code>GML_STRING</code><br></td>
+<td><code>value</code> is a string<br></td>
+<td>data in <code>value.string</code></td>
+</tr>
 
-`value` is a floating point number  
+<tr>
+<td><code>GML_LIST</code><br></td>
+<td><code>value</code> is a list of <em>key-value</em> pairs<br></td>
+<td>data in <code>value.list</code></td>
+</tr>
 
-data in `value.floating`
+<caption align="bottom"><em>Table 2.</em> Enumeration <code><a 
+name="GML_value">GML_value</a></code>, parser related entries </caption>
 
-`GML_STRING`  
-
-`value` is a string  
-
-data in `value.string`
-
-`GML_LIST`  
-
-`value` is a list of *key-value* pairs  
-
-data in `value.list`
-
-*Table 2.* Enumeration `GML_value`, parser related entries
+</table>
 
 The data structure `GML_pair_val` is defined as follows:
 
