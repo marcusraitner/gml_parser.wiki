@@ -1,22 +1,5 @@
 # A Sample Parser for GML
 
-<table>
-<tbody>
-<tr class="odd">
-<td style="text-align: center;">Marcus Raitner<br />
-Lehrstuhl für Theoretische Informatik<br />
-Universität Passau<br />
-94032 Passau<br />
-<code>raitner@fmi.uni-passau.de</code></td>
-<td style="text-align: center;">Michael Himsolt<br />
-Lehrstuhl für Theoretische Informatik<br />
-Universität Passau<br />
-94032 Passau<br />
-<code>himsolt@fmi.uni-passau.de </code></td>
-</tr>
-</tbody>
-</table>
-
 ## **Table of Contents**
 
 1.  [Introduction](#Introduction)
@@ -417,8 +400,3 @@ keys to `standard output`.
             }
         }
     }
-
------
-
-[Marcus Raitner](mailto:raitner@fmi.uni-passau.de), [Michael
-Himsolt](http://www.fmi.uni-passau.de/~himsolt)
